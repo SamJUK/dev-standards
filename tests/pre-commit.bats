@@ -40,3 +40,9 @@ setup() {
     git add big.bin
     blocked large-files git commit -q -m 'feat: big'
 }
+
+@test "lock file over 500KB" {
+    head -c 600000 /dev/zero > composer.lock
+    git add composer.lock
+    git commit -q -m 'chore: lock'
+}

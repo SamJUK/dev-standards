@@ -61,7 +61,7 @@ Everyone else runs `lefthook install` once per clone.
 | pre-commit | `debug-statements` | `dd(`, `dump(`, `ray(`, `console.log(`, `debugger;` |
 | pre-commit | `private-keys` | Private key blocks |
 | pre-commit | `credential-files` | `auth.json`, `.env`, `env.php`, `.npmrc`, SSH keys, certificates |
-| pre-commit | `large-files` | Files over 500KB not tracked by Git LFS |
+| pre-commit | `large-files` | Files over 500KB not tracked by Git LFS (lock files exempt) |
 | pre-commit | `php-standards` | PHPCS and PHPStan (Magento), Pint and PHPStan (Laravel) |
 | pre-commit | `magento-object-manager` | `ObjectManager::getInstance()` |
 | pre-commit | `node-checks` | Failing `lint`, `check` or `typecheck` scripts |
